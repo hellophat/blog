@@ -1,0 +1,285 @@
+# Mã cảnh	Tiêu đề hiển thị	* nếu có trong mục lục
+a01b	Mở đầu	*
+a01	Thoát khỏi khoang hạng ba	*
+a01d	Hồi tưởng trong căn hộ	*
+a01e	Hành lang boong D	*
+m10a	Tập hợp tại cầu thang trung tâm	*
+m10a1a	Nhờ Ace và Lotus giúp
+m10a1b	Nhờ Snake và Seven giúp
+m10a1c	Nhờ Santa và June giúp
+m10a1z	Mở cửa cùng cả nhóm
+m10a2a	Đoán rằng chỉ hai người được qua
+m10a2b	Đoán rằng mọi người đã quét vòng đều phải qua
+m10a2c	Đoán rằng hơn sáu người được qua
+m10a2z	Quy tắc qua cửa
+m10a3a	Chọn kết quả là 2
+m10a3b	Chọn kết quả là 3
+m10a3c	Chọn kết quả là 4
+m10a3d	Chọn kết quả là 5
+m10a3z	Quyết định giữa Cửa 4 và Cửa 5	*
+a11b	Chọn Cửa 4
+a11	Cửa 4 — Thoát khỏi khoang hạng hai	*
+a11d.a	Gặp lại người bạn thời thơ ấu
+a11d.a1a	Thừa nhận là có lo
+a11d.a1b	Nói rằng không phải vậy
+a11d.a1z	June nhắc đến biệt danh cũ
+a11d.b	Lời nguyền xác ướp Ai Cập
+a11d.b1a	Một con tàu mô phỏng Titanic
+a11d.b1b	Chính con tàu Titanic
+a11d.b1c	Tin vào lời nguyền
+a11d.b1d	Hoài nghi lời nguyền
+a11d.b1z	Câu chuyện về xác ướp
+a11d.c	Cỏ bốn lá và nguồn gốc tên Nonary
+a11d.c1a	Nhận chiếc đánh dấu sách
+a11d.c1b	Không nhận chiếc đánh dấu sách
+a11d.c1e	Từ chối lần nữa
+a11d.c1f	Đổi ý và nhận món quà
+a11d.c1g	Santa tiếp tục câu chuyện
+a11d.c1d	Nghĩ đến chơi chứng khoán
+a11d.c1c	Nghĩ đến cờ bạc
+a11d.d	Sheldrake và trường hình thái
+a11d.d1b	Nhìn thấy con bướm
+a11d.d1c	Nhìn thấy cá koi
+a11d.d1d	Nhìn thấy con chó
+a11d.d1e	Nhìn thấy con thuyền trên hồ
+a11d.d1f	Nhìn thấy Funyarinpa
+a11d.d1a	Nhìn thấy khuôn mặt
+a11d.d1z	Giải thích về hình vẽ
+a12b	Sau khi thoát khỏi khoang hạng hai
+a12	Cửa 4 — Thoát khỏi nhà bếp	*
+a12d.a	Lời tiên đoán về vụ chìm tàu Titanic
+a12d.a2a	Chưa nghe chuyện đó
+a12d.a1a	Đã nghe chuyện đó
+a12d.a1z	Những câu chuyện giống nhau
+a12d.a1z1	June hỏi lại về lời nguyền
+a12d.a1z2	Junpei đặt giả thuyết
+a12d.b	Bước vào phòng đông lạnh
+a12d.c	Ice-9 và sự kết tinh của glycerin
+a12d.c1a	Muốn rời phòng đông lạnh ngay
+a12d.c1b	Thấy nhiệt độ ấy thật kỳ lạ
+a12d.c1c	Hỏi tên loại băng
+a12d.c2a	Thấy câu chuyện thú vị
+a12d.c3b	Cảm thấy khó chịu
+a12d.c3a	Cảm thấy ấn tượng
+a12d.c3c	Hỏi về mối liên hệ với Ice-9
+a12d.c2b	Không bận tâm
+a12d.d	Kiểm tra lối ra khỏi phòng đông lạnh
+a12e	Sau khi thoát khỏi nhà bếp
+b11b	Chọn Cửa 5
+b11	Cửa 5 — Thoát khỏi khoang hạng nhất	*
+b11d.a	Chứng mất trí nhớ của Seven
+b11d.b	Thị lực của Snake
+b12b	Sau khi thoát khỏi khoang hạng nhất
+b12	Cửa 5 — Thoát khỏi sòng bạc	*
+b12d.a	Bàn chơi Baccarat
+b12e	Sau khi thoát khỏi sòng bạc
+m20a	Gặp nhau trong phòng bệnh	*
+m20a.a0	Đến sòng bạc ở boong B
+m20a.b0	Đến khoang hạng nhất ở boong B
+m20a.c0	Đến hành lang boong C
+m20a.d0	Trở lại phòng bệnh lớn
+m20a.a	Gặp Lotus ở sòng bạc
+m20a.a1	Nghe Lotus nói
+m20a.ab1	Từ sòng bạc đến khoang hạng nhất
+m20a.b	Tìm kiếm trong khoang hạng nhất
+m20a.b1	Bắt chuyện trong khoang hạng nhất
+m20a.ba2	Quay lại sòng bạc từ khoang hạng nhất
+m20a.ab2	Quay lại khoang hạng nhất từ sòng bạc
+m20a.c	Tìm kiếm ở hành lang boong C
+m20a.c1	Chạy đến chỗ Ace
+m20a.d	Tìm kiếm trong phòng bệnh lớn
+m20a.d1	Bắt chuyện trong phòng bệnh
+m20a.d3	Nghi ngờ Snake
+m20a.d9	Junpei tổng hợp những gì đã biết
+m20a.ac1	Từ sòng bạc đến hành lang boong C
+m20a.ca2	Quay lại sòng bạc từ hành lang
+m20a.ac2	Quay lại hành lang từ sòng bạc
+m20a.cb2	Quay lại khoang hạng nhất từ hành lang
+m20a.bc2	Quay lại hành lang từ khoang hạng nhất
+m20a.cd1	Từ hành lang đến phòng bệnh
+m20a.da2	Quay lại sòng bạc từ phòng bệnh
+m20a.ad2	Quay lại phòng bệnh từ sòng bạc
+m20a.db2	Quay lại khoang hạng nhất từ phòng bệnh
+m20a.bd2	Quay lại phòng bệnh từ khoang hạng nhất
+m20a.dc2	Quay lại hành lang từ phòng bệnh
+m20a.d2	Rời phòng bệnh trong im lặng
+m20a.da1	Từ phòng bệnh đến sòng bạc
+m20a.a2	Từ chối và rời sòng bạc
+m20a.db1	Từ phòng bệnh đến khoang hạng nhất
+m20a.b2	Để cô ấy yên
+m20a.bc1	Từ khoang hạng nhất đến hành lang
+m20a.c2	Để Ace xử lý
+m20a.cd2	Quay lại phòng bệnh từ hành lang
+m20a.ba1	Từ khoang hạng nhất đến sòng bạc
+m20a.ad1	Từ sòng bạc đến phòng bệnh
+m20a.d4	Nghi ngờ Lotus
+m20a.dc1	Từ phòng bệnh đến hành lang boong C
+m20a.cb1	Từ hành lang đến khoang hạng nhất
+m20a.bd1	Từ khoang hạng nhất đến phòng bệnh
+m20a.d5	Nghi ngờ Zero
+m20a.ca1	Từ hành lang đến sòng bạc
+m20a.d6	Nghi ngờ có người ngoài nhóm
+m20d.e	Kết thúc cuộc tìm kiếm
+m20a.f1	Chưa đồng ý với cách chia nhóm
+m20a.f2	Đồng ý với cách chia nhóm
+m20a.f3	Quyết định chia nhóm	*
+b21b.a1	Chọn Cửa 8
+b21	Cửa 8 — Thoát khỏi phòng thí nghiệm	*
+b21d.a	Màn hình không dây và chứng khó nhận diện khuôn mặt
+b21d.a-tiep-110	Tiếp tục câu chuyện về nhận diện khuôn mặt
+b21d.b	Tai nạn của Snake
+b21e	Sau khi thoát khỏi phòng thí nghiệm
+m20a.f4	Đề xuất đi qua Cửa 3
+a21b.a2	Chọn Cửa 7 sau khi cân nhắc
+a21b	Chọn Cửa 7
+a21b.a	Phản ứng của June trước Cửa 7
+a21	Cửa 7 — Thoát khỏi phòng mổ	*
+a21d.a	Câu chuyện về All-Ice
+a21d.a1	Nhắc lại chuyện Ice-9
+a21d.a1a	Hỏi về điều June đang nghĩ
+a21d.a1b	Hỏi June về Ice-9
+a21d.a2	Nghe về Ice-9 lần đầu
+a21d.b	Tất của Locke và con tàu Theseus
+a21d.b1	Quyết định có tặng cỏ bốn lá
+a21d.b1a	Bảo Clover đã đến lúc rời đi
+a21d.b1b	Tặng Clover cỏ bốn lá
+a21d.b1c	Chọn vá chiếc tất
+a21d.b1f	Nếu chiếc tất lại thủng
+a21d.b1d	Chọn vứt chiếc tất
+a21e	Sau khi thoát khỏi phòng mổ
+c21b	Chọn Cửa 3
+c21	Cửa 3 — Thoát khỏi phòng tắm	*
+c21d.a	Những chiếc chuồng thỏ
+c21d.b	Nhiệt độ 107 độ F
+c21e	Sau khi thoát khỏi phòng tắm
+m30a	Hội ngộ trong phòng bệnh	*
+m30a.8	Trở về từ Cửa 8
+m30a.7	Trở về từ Cửa 7
+m30a.78	Kiểm lại những chìa khóa chưa dùng
+m30a.a1	Tin rằng có lý do
+m30a.a2	Không biết lý do
+m30a.a3	June nói về thang máy boong C
+m30a.b1	Đoán June ngại ở riêng với Junpei
+m30a.b2	Đoán thang máy chỉ có thể đi xuống
+m30a.b3	Giới hạn của thang máy
+m30a.b6	Junpei đề nghị quay lại
+m30a.3	Trở về từ Cửa 3
+m30a.c1	Chưa chắc Zero còn ở trên tàu
+m30a.c2	Tin rằng Zero còn ở trên tàu
+m30a.d1	Cho rằng chuyện đó có thể xảy ra
+m30a.d2	Bác bỏ giả thuyết
+m30a.e	Đến đầu đọc thẻ Mercury
+m30a.e-tiep-3	Đến đầu đọc Mercury sau Cửa 7 hoặc Cửa 8
+a31b	Chọn Cửa 1
+a31	Cửa 1 — Thoát khỏi phòng hải đồ	*
+a31d.a	Bị bắt quả tang
+a31d.a1	Nói rằng có vấn đề
+a31d.a11	Viện cớ để chia việc
+a31d.a12	Junpei tự hỏi vì sao mình nói vậy
+a31d.a2	Nói rằng không hẳn có vấn đề
+a31d.a21	Tìm cách để Ace rời đi
+a31d.a22	Tránh ánh mắt Ace
+a31d.a3	Ace quan sát Junpei
+a31d.a31	Junpei thở phào
+a31d.a310	Tìm hai số trên vòng tay
+a31d.a311	Chọn Ace và Santa
+a31d.a312	Chọn Ace và June
+a31d.a313	Chọn Ace và Seven
+a31d.a314	Chọn Ace và Lotus
+a31d.a315	Chọn Santa và June
+a31d.a317	Chọn Santa và Lotus
+a31d.a318	Chọn June và Seven
+a31d.a319	Chọn June và Lotus
+a31d.a31a	Chọn Seven và Lotus
+a31d.a316	Chọn Santa và Seven
+a31d.a32	Cơn đau đầu của Junpei
+a31d.a321	Ace thò tay vào túi Junpei
+a32b	Sau khi thoát khỏi phòng hải đồ
+a32	Cửa 1 — Thoát khỏi phòng thuyền trưởng	*
+a32d.a	Zero và số phận của Snake
+a32d.a1	Junpei suy đoán về Zero
+a32d.a2	Clover lo cho Snake
+a32d.b	ALLICE và cuốn sách chữ tượng hình
+a32d.b1	Liên hệ giữa ALL-ICE và Alice
+a32d.b2	Cân nhắc cách đọc ALL ICE
+m40a	Sau khi thoát khỏi phòng thuyền trưởng	*
+m40a.1	Mẩu giấy Clover tìm thấy
+m40a.2	Clover suy nghĩ về mẩu giấy
+m40a.3	Junpei cân nhắc manh mối
+m40a.4	Đi thang máy xuống boong E
+m40a.5	Bước qua cánh cửa
+m40a.50	Quay lại câu đố vòng tay
+m40a.51	Bấm phải ba lần rồi trái ba lần
+m40a.52	Bấm trái ba lần rồi phải ba lần
+m40a.54	Bấm xen kẽ, bắt đầu bên trái
+m40a.55	Bấm phải, phải, trái, trái, phải, trái
+m40a.56	Bấm trái, trái, phải, phải, trái, phải
+m40a.53	Bấm xen kẽ, bắt đầu bên phải
+m40a.5z	Chọn nhóm để quét vòng tay
+m40a.5a	Chọn Snake, Junpei và Cap
+m40a.5b	Chọn Snake, Clover và Cap
+m40a.5c	Chọn Snake, Junpei, Seven và Cap
+m40a.5d	Chọn Snake, Clover, Seven và Cap
+m40a.5f	Chọn Seven, Clover và Cap
+m40a.5e	Chọn Seven, Junpei và Cap
+a41	Cửa 9 — Thoát khỏi thư viện	*
+a41d.a	Sự thật về Snake
+a42b	Sau khi thoát khỏi thư viện
+a42	Cửa 9 — Thoát khỏi phòng làm việc	*
+a42d.a	Ký ức của Seven
+c21e.1	Tiếp tục sau Cửa 3
+c31b	Chọn Cửa 2
+c31b.1	Junpei tuyên bố chọn Cửa 2
+c31b.2	Tìm thiết bị DEAD
+c31	Cửa 2 — Thoát khỏi phòng giam	*
+c31d.a	Điều tra vụ bắt cóc chín năm trước
+c32b	Sau khi thoát khỏi phòng giam
+c32	Cửa 2 — Thoát khỏi phòng tra tấn	*
+c32d.a	Các con gái của Lotus và thí nghiệm Ganzfeld
+b31b	Chọn Cửa 6
+b31	Cửa 6 — Thoát khỏi phòng máy hơi nước	*
+b31d.a	Thí nghiệm mê cung chuột
+b32d.a1	Santa kể về thí nghiệm
+b32d.a2	Rời bánh tời trong im lặng
+b32b	Sau khi thoát khỏi phòng máy
+b31d.c	Hai ông già Noel và em gái Santa
+b32b.1	Chuyện gia đình Santa
+b32b.2	Truyện về hai ông già Noel
+b32b.3	Santa giục cả nhóm lên đường
+b32	Cửa 6 — Thoát khỏi khoang hàng	*
+b32d.a	Ace và chứng khó nhận diện khuôn mặt
+b32d.a1-lan-2	Junpei chạy đến chỗ June
+b32d.a2-lan-2	Junpei tự giải câu đố chín chiếc hộp
+b32d.b	Chiếc quan tài trong khoang hàng
+bed1	Sau khi thoát khỏi khoang hàng
+bed2	Trở lại cầu thang boong C
+bbad	Kết thúc Con dao
+bbad-tiep-25	Sau kết thúc Con dao
+ced1	Kết thúc Tàu ngầm
+abad	Kết thúc Chiếc rìu
+aed0	Kết thúc Quan tài
+bed3	Kết thúc Két sắt — Chiếc két
+bed2.1	Chọn tay phải
+bed2.2	Chọn tay trái
+bed2.3	Giải nghĩa manh mối tay trái
+bed2.40	Thử cách đọc khác
+bed2.41	Đọc thành tiếng
+bed2.42	Đổi chỗ hai từ
+bed2.44	Đọc ngược hai từ
+bed2.43	Tìm nghĩa khác của hai từ
+bed2.50	Quay lại câu đố thứ tự bấm
+bed2.51	Thử phải ba lần rồi trái ba lần
+bed2.52	Thử trái ba lần rồi phải ba lần
+bed2.54	Thử xen kẽ, bắt đầu bên trái
+bed2.55	Thử phải, phải, trái, trái, phải, trái
+bed2.56	Thử trái, trái, phải, phải, trái, phải
+bed2.53	Thử xen kẽ, bắt đầu bên phải
+bed3.a	Kết thúc Két sắt — Kẻ tình nghi
+bed4	Kết thúc Két sắt — Chiếc quan tài
+bed4.0	Chọn tổ hợp vòng tay
+bed4.1	Chọn Snake, Junpei và chiếc vòng
+bed4.3	Chọn Snake, Junpei, Seven và chiếc vòng
+bed4.2	Chọn Junpei, Seven và chiếc vòng
+aed1	Kết thúc thật — Lời thú nhận
+aed2	Kết thúc thật — Nỗi buồn hình thái
+aed3	Kết thúc thật — Lời hứa
